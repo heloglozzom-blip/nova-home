@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova Home</title>
+<meta name="description" content="Nova Home: أدوات منزلية بترتب بيتك وبتريّحك. توصيل للضفة والداخل.">
+<!-- Meta Pixel: بنفعّله لما توصلنا رقم البيكسل (PIXEL_ID)
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','PIXEL_ID');fbq('track','PageView');
+</script>
+-->
+<style>
+:root{--bg:#fbf8f3;--card:#ffffff;--text:#24201b;--muted:#6f685e;--accent:#b8875a;--accent2:#2f4b45;--line:#ece5da;--soft:#f3ece2}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#151412;--card:#1f1d1a;--text:#f3efe8;--muted:#aaa296;--accent:#d6a676;--accent2:#8fb5ab;--line:#322e29;--soft:#26231f}}
+:root[data-theme="dark"]{--bg:#151412;--card:#1f1d1a;--text:#f3efe8;--muted:#aaa296;--accent:#d6a676;--accent2:#8fb5ab;--line:#322e29;--soft:#26231f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;line-height:1.7;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap" style="display:flex;align-items:center;justify-content:space-between;padding-top:18px;padding-bottom:18px">
+<div style="font-weight:800;font-size:22px;letter-spacing:.5px">Nova <span style="color:var(--accent)">Home</span></div>
+<a href="#order" style="text-decoration:none;background:var(--accent2);color:#fff;padding:8px 16px;border-radius:999px;font-size:15px;font-weight:700">اطلب هلأ</a>
+</div>
+<div class="wrap" style="padding-top:28px;padding-bottom:44px">
+<p style="margin:0 0 8px;color:var(--accent);font-weight:700">أدوات منزلية عملية</p>
+<h1 style="margin:0 0 14px;font-size:clamp(30px,6vw,48px);line-height:1.25;max-width:640px">بيت مرتّب، وبال مرتاح 🤍</h1>
+<p style="margin:0 0 24px;color:var(--muted);max-width:560px">منتجات صغيرة بتحل مشاكل كبيرة بالبيت: الغسيل، الكنادر، التسريحة والتنظيف. وبنوصلك لعند باب بيتك بالضفة والداخل.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap">
+<a href="#products" style="text-decoration:none;background:var(--accent);color:#fff;padding:12px 22px;border-radius:12px;font-weight:700">شوف المنتجات</a>
+<a href="#order" style="text-decoration:none;border:1.5px solid var(--line);padding:12px 22px;border-radius:12px;font-weight:700">كيف بطلب؟</a>
+</div>
+</div>
+</header>
+
+<style>
+.sec{padding:44px 0}
+.sec h2{font-size:28px;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/5;background:linear-gradient(135deg,var(--soft),var(--line));display:flex;align-items:center;justify-content:center;font-size:56px;position:relative}
+.ph small{position:absolute;bottom:10px;font-size:12px;color:var(--muted);background:var(--card);padding:2px 10px;border-radius:999px}
+.body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{margin:0;font-size:19px}
+.body p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.price{font-weight:800;color:var(--accent)}
+.btn{display:block;text-align:center;text-decoration:none;background:var(--accent2);color:#fff;padding:10px;border-radius:10px;font-weight:700;font-size:15px}
+</style>
+<section class="sec" id="products">
+<div class="wrap">
+<h2>منتجاتنا</h2>
+<p class="sub">كل منتج إلو حكاية مع بيتك.</p>
+<div class="grid">
+<div class="card"><div class="ph">🧺<small>صورة المنتج</small></div><div class="body"><h3>نشّافة ملابس كهربائية</h3><p>بتتعلّق بالحمّام، بتعلّق أواعيك جوّاها، وبكبسة زر بتنشف. صغيرة ومناسبة للشقق والبيوت الصغيرة.</p><div class="price">السعر: [بنضيفه]</div><a class="btn" href="#order">اطلبها</a></div></div>
+<div class="card"><div class="ph">👟<small>صورة المنتج</small></div><div class="body"><h3>خزانة أحذية</h3><p>الكنادر كلها بمكان واحد، مرتّبة ومسكّرة، ومدخل البيت بيرجع يتنفّس.</p><div class="price">السعر: [بنضيفه]</div><a class="btn" href="#order">اطلبها</a></div></div>
+<div class="card"><div class="ph">💄<small>صورة المنتج</small></div><div class="body"><h3>تسريحة ومنظّم</h3><p>مكان لكل إشي على التسريحة. وهدية حلوة لمرتك.</p><div class="price">السعر: [بنضيفه]</div><a class="btn" href="#order">اطلبها</a></div></div>
+<div class="card"><div class="ph">✨<small>صورة المنتج</small></div><div class="body"><h3>أدوات تنظيف</h3><p>تنظيف بيوصل لكل زاوية، وما بيخلّي حماتك تلاقي غبرة 😉</p><div class="price">السعر: [بنضيفه]</div><a class="btn" href="#order">اطلبها</a></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.f{background:var(--soft);border-radius:16px;padding:20px}
+.f b{display:block;font-size:18px;margin-bottom:4px}
+.f span{color:var(--muted);font-size:15px}
+</style>
+<section class="sec" style="padding-top:10px">
+<div class="wrap feat">
+<div class="f"><b>🚚 توصيل للضفة والداخل</b><span>بنوصلك لعند البيت.</span></div>
+<div class="f"><b>💬 طلب سهل</b><span>رسالة وحدة وبنرتب معك كل إشي.</span></div>
+<div class="f"><b>🏠 منتجات مجرّبة</b><span>اخترناها لأنها بتحل مشاكل حقيقية بالبيت.</span></div>
+</div>
+</section>
+
+<style>
+.steps{counter-reset:s;display:grid;gap:12px;margin:0 0 26px;padding:0;list-style:none}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;gap:14px;align-items:center}
+.steps li::before{content:counter(s);flex:none;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{text-decoration:none;padding:11px 18px;border-radius:12px;font-weight:700;border:1.5px solid var(--line);background:var(--card)}
+.links a.wa{background:#1f9d55;color:#fff;border-color:#1f9d55}
+</style>
+<section class="sec" id="order">
+<div class="wrap">
+<h2>كيف بطلب؟</h2>
+<p class="sub">بثلاث خطوات بس.</p>
+<ol class="steps">
+<li>اختار المنتج اللي بدك ياه.</li>
+<li>ابعتلنا رسالة على واتساب أو إنستغرام أو فيسبوك.</li>
+<li>بنأكد معك العنوان والسعر، وبنوصلك الطلب.</li>
+</ol>
+<div class="links">
+<a class="wa" href="https://wa.me/WHATSAPP_NUMBER">واتساب [رقمك]</a>
+<a href="https://www.instagram.com/shopnovahome.ps/">إنستغرام</a>
+<a href="https://www.facebook.com/111068805051363">فيسبوك</a>
+<a href="https://www.tiktok.com/@klmaelzmbetak">تيك توك</a>
+</div>
+</div>
+</section>
+
+<footer style="border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px">
+<div class="wrap">© Nova Home · أدوات منزلية · توصيل للضفة والداخل</div>
+</footer>
+</body>
+</html>
