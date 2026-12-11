@@ -47,8 +47,9 @@ a{color:inherit;text-decoration:none}
 .hero .art{font-size:clamp(64px,14vw,120px);opacity:.9}
 
 /* دوائر الأقسام */
-.circles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 8px;text-align:center}
-.circles a{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px}
+.circles{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:18px -12px 8px;padding:0 12px 6px;text-align:center;scrollbar-width:none}
+.circles::-webkit-scrollbar{display:none}
+.circles a{flex:none;width:76px;scroll-snap-align:start;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;line-height:1.3}
 .circles span{width:68px;height:68px;border-radius:50%;background:var(--soft);display:flex;align-items:center;justify-content:center;font-size:30px;border:1px solid var(--line)}
 
 /* عنوان قسم */
@@ -111,12 +112,13 @@ footer{padding:22px 0 10px;color:var(--muted);font-size:12px;text-align:center}
 <div class="icons"><a href="#order" aria-label="اطلب">🛍️</a></div>
 </div>
 <nav class="cats">
-<a class="on" href="#products">الكل</a>
+<a class="on" href="#products">🔥 عروض اليوم</a>
+<a href="#products">المنزل والديكور</a>
+<a href="#products">التخزين والترتيب</a>
 <a href="#products">الغسيل</a>
-<a href="#products">التخزين</a>
-<a href="#products">التسريحة</a>
 <a href="#products">التنظيف</a>
-<a href="#products">جديدنا</a>
+<a href="#products">عروض الشتاء</a>
+<a href="#products">وصل حديثًا</a>
 <a href="#order">كيف بطلب؟</a>
 </nav>
 </div>
@@ -134,11 +136,17 @@ footer{padding:22px 0 10px;color:var(--muted);font-size:12px;text-align:center}
 <div class="art">🏠</div>
 </section>
 
-<section class="circles">
+<section class="circles" aria-label="الأقسام">
+<a href="#products"><span>🔥</span>عروض اليوم</a>
+<a href="#products"><span>🛋️</span>المنزل والديكور</a>
+<a href="#products"><span>📦</span>التخزين والترتيب</a>
 <a href="#products"><span>🧺</span>الغسيل</a>
 <a href="#products"><span>👟</span>الأحذية</a>
-<a href="#products"><span>💄</span>التسريحة</a>
+<a href="#products"><span>💄</span>التسريحة والعناية</a>
 <a href="#products"><span>✨</span>التنظيف</a>
+<a href="#products"><span>❄️</span>عروض الشتاء</a>
+<a href="#products"><span>⏳</span>القطعة الأخيرة</a>
+<a href="#products"><span>🆕</span>وصل حديثًا</a>
 </section>
 
 <section id="products">
